@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Letter for You • 2026</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500&family=Parisienne&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene-wrapper">
+    <!-- Ornamen minimalis: sparkles & pita tipis -->
+    <div class="ornaments" aria-hidden="true">
+      <svg class="sparkle s-1" viewBox="0 0 24 24"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+      <svg class="sparkle s-2" viewBox="0 0 24 24"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+      <svg class="sparkle s-3" viewBox="0 0 24 24"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+      <svg class="sparkle s-4" viewBox="0 0 24 24"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+      <span class="mini-star st-1">✦</span>
+      <span class="mini-star st-2">✧</span>
+      <span class="mini-star st-3">✦</span>
+      <div class="ribbon-line r-left"></div>
+      <div class="ribbon-line r-right"></div>
+    </div>
+
+    <!-- Header teks di atas amplop -->
+    <header class="scene-header" id="sceneHeader">
+      <p class="eyebrow">A little letter for you</p>
+      <h1 class="main-title">Happy New Year 2026</h1>
+    </header>
+
+    <!-- Area utama amplop -->
+    <div class="envelope-stage">
+      <div class="envelope-float" id="envelopeFloat">
+        <div class="envelope-container" id="envelopeContainer">
+          <!-- Lapisan belakang amplop (terlihat polkadot di bagian dalam seperti referensi) -->
+          <div class="envelope-back">
+            <div class="inner-lining"></div>
+          </div>
+
+          <!-- Kertas surat Ivory Mist yang keluar & zoom-in -->
+          <article class="letter-paper" id="letterPaper">
+            <div class="letter-border">
+              <p class="letter-date">Welcome 2026</p>
+              <h2 class="letter-heading">A Little Letter for You</h2>
+              <div class="letter-divider">
+                <span></span><i class="tiny-heart">♥</i><span></span>
+              </div>
+              <p class="letter-body">
+                Di balik amplop kecil ini, tersimpan ucapan hangat dan rangkaian kenangan manis untuk membuka lembaran baru di tahun 2026.
+              </p>
+            </div>
+          </article>
+
+          <!-- Lipatan depan amplop (kiri, kanan, bawah) -->
+          <div class="envelope-front">
+            <svg viewBox="0 0 360 230" class="front-svg" preserveAspectRatio="none">
+              <!-- Lipatan Kiri -->
+              <polygon points="0,0 180,122 0,230" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Lipatan Kanan -->
+              <polygon points="360,0 180,122 360,230" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Lipatan Bawah dengan ujung melengkung lembut -->
+              <path d="M0,230 L162,110 Q180,98 198,110 L360,230 Z" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <!-- Tutup atas segitiga (Pointed Flap) dengan animasi 3D -->
+          <div class="envelope-flap" id="envelopeFlap">
+            <!-- Sisi luar flap (tertutup) -->
+            <div class="flap-face flap-outside">
+              <svg viewBox="0 0 360 155" preserveAspectRatio="none">
+                <path
+                  d="M0,0 L360,0 L194,142 Q180,154 166,142 Z"
+                  fill="#FFD0CD"
+                  stroke="#6F4E37"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <!-- Sisi dalam flap (polkadot + bingkai pastel seperti referensi) -->
+            <div class="flap-face flap-inside">
+              <svg viewBox="0 0 360 155" preserveAspectRatio="none">
+                <defs>
+                  <pattern id="polkaPattern" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <rect width="28" height="28" fill="#FFF8E7" />
+                    <circle cx="7" cy="7" r="3.4" fill="#FBF2C0" />
+                    <circle cx="21" cy="7" r="3.4" fill="#F7DAD9" />
+                    <circle cx="14" cy="21" r="3.4" fill="#C2A894" opacity="0.55" />
+                  </pattern>
+                </defs>
+                <!-- Frame luar flap -->
+                <path
+                  d="M0,0 L360,0 L194,142 Q180,154 166,142 Z"
+                  fill="#FFD0CD"
+                  stroke="#6F4E37"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+                <!-- Lapisan dalam polkadot -->
+                <path
+                  d="M20,0 L340,0 L189,128 Q180,136 171,128 Z"
+                  fill="url(#polkaPattern)"
+                  stroke="#E5B7B4"
+                  stroke-width="0.9"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Segel Hati Interaktif (terbelah 2 saat diklik) -->
+          <button
+            class="heart-seal-btn"
+            id="heartSealBtn"
+            type="button"
+            aria-label="Buka segel surat berbentuk hati"
+          >
+            <svg viewBox="0 0 100 92" class="heart-svg">
+              <!-- Belahan Kiri -->
+              <g class="heart-half heart-left">
+                <path
+                  d="M50,86 C20,66 4,48 4,28 C4,12 16,4 30,4 C40,4 46,10 50,18 L50,86 Z"
+                  fill="#6F4E37"
+                  stroke="#FFF8E7"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M50,76 C26,60 13,44 13,28 C13,18 20,13 29,13 C37,13 44,18 48,25"
+                  fill="none"
+                  stroke="#FFF8E7"
+                  stroke-width="1.2"
+                  stroke-dasharray="3 3"
+                  opacity="0.75"
+                />
+              </g>
+              <!-- Belahan Kanan -->
+              <g class="heart-half heart-right">
+                <path
+                  d="M50,86 C80,66 96,48 96,28 C96,12 84,4 70,4 C60,4 54,10 50,18 L50,86 Z"
+                  fill="#6F4E37"
+                  stroke="#FFF8E7"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M50,76 C74,60 87,44 87,28 C87,18 80,13 71,13 C63,13 56,18 52,25"
+                  fill="none"
+                  stroke="#FFF8E7"
+                  stroke-width="1.2"
+                  stroke-dasharray="3 3"
+                  opacity="0.75"
+                />
+              </g>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Petunjuk kecil -->
+    <p class="hint-text" id="hintText">Ketuk segel hati untuk membuka surat</p>
+  </main>
+
+  <!-- Overlay penuh setelah transisi zoom selesai (Placeholder Scene 2) -->
+  <section class="scene-two-overlay" id="sceneTwoOverlay" aria-hidden="true">
+    <div class="scene-two-card">
+      <p class="scene-two-eyebrow">Chapter 01 • 2026</p>
+      <h2 class="scene-two-title">Our Sweet Memories Begin</h2>
+      <p class="scene-two-copy">
+        Transisi Scene 1 selesai. Bagian ini sudah siap kamu sambungkan dengan isi Scene 2 website Happy New Year 2026 milikmu.
+      </p>
+      <button class="replay-btn" id="replayBtn" type="button">Ulangi Amplop</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
