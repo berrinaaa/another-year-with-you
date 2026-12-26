@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A Little Letter for You • 2026</title>
+  <title>A Little Letter for You • 2027</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500&family=Parisienne&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500&family=Parisienne&family=Quicksand:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- ===== SCENE 1: A LITTLE LETTER FOR YOU ===== -->
   <main class="scene-wrapper">
     <!-- Ornamen minimalis: sparkles & pita tipis -->
     <div class="ornaments" aria-hidden="true">
@@ -31,14 +32,13 @@
     <!-- Header teks di atas amplop -->
     <header class="scene-header" id="sceneHeader">
       <p class="eyebrow">A little letter for you</p>
-      <h1 class="main-title">Happy New Year 2026</h1>
     </header>
 
     <!-- Area utama amplop -->
     <div class="envelope-stage">
       <div class="envelope-float" id="envelopeFloat">
         <div class="envelope-container" id="envelopeContainer">
-          <!-- Lapisan belakang amplop (terlihat polkadot di bagian dalam seperti referensi) -->
+          <!-- Lapisan belakang amplop (motif polkadot di bagian dalam) -->
           <div class="envelope-back">
             <div class="inner-lining"></div>
           </div>
@@ -46,32 +46,21 @@
           <!-- Kertas surat Ivory Mist yang keluar & zoom-in -->
           <article class="letter-paper" id="letterPaper">
             <div class="letter-border">
-              <p class="letter-date">Welcome 2026</p>
-              <h2 class="letter-heading">A Little Letter for You</h2>
-              <div class="letter-divider">
-                <span></span><i class="tiny-heart">♥</i><span></span>
-              </div>
-              <p class="letter-body">
-                Di balik amplop kecil ini, tersimpan ucapan hangat dan rangkaian kenangan manis untuk membuka lembaran baru di tahun 2026.
-              </p>
+              <h2 class="letter-only-title">Happy New Year 2027</h2>
             </div>
           </article>
 
           <!-- Lipatan depan amplop (kiri, kanan, bawah) -->
           <div class="envelope-front">
             <svg viewBox="0 0 360 230" class="front-svg" preserveAspectRatio="none">
-              <!-- Lipatan Kiri -->
               <polygon points="0,0 180,122 0,230" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
-              <!-- Lipatan Kanan -->
               <polygon points="360,0 180,122 360,230" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
-              <!-- Lipatan Bawah dengan ujung melengkung lembut -->
               <path d="M0,230 L162,110 Q180,98 198,110 L360,230 Z" fill="#FFD0CD" stroke="#6F4E37" stroke-width="1.2" stroke-linejoin="round" />
             </svg>
           </div>
 
           <!-- Tutup atas segitiga (Pointed Flap) dengan animasi 3D -->
           <div class="envelope-flap" id="envelopeFlap">
-            <!-- Sisi luar flap (tertutup) -->
             <div class="flap-face flap-outside">
               <svg viewBox="0 0 360 155" preserveAspectRatio="none">
                 <path
@@ -83,7 +72,6 @@
                 />
               </svg>
             </div>
-            <!-- Sisi dalam flap (polkadot + bingkai pastel seperti referensi) -->
             <div class="flap-face flap-inside">
               <svg viewBox="0 0 360 155" preserveAspectRatio="none">
                 <defs>
@@ -94,7 +82,6 @@
                     <circle cx="14" cy="21" r="3.4" fill="#C2A894" opacity="0.55" />
                   </pattern>
                 </defs>
-                <!-- Frame luar flap -->
                 <path
                   d="M0,0 L360,0 L194,142 Q180,154 166,142 Z"
                   fill="#FFD0CD"
@@ -102,7 +89,6 @@
                   stroke-width="1.4"
                   stroke-linejoin="round"
                 />
-                <!-- Lapisan dalam polkadot -->
                 <path
                   d="M20,0 L340,0 L189,128 Q180,136 171,128 Z"
                   fill="url(#polkaPattern)"
@@ -122,7 +108,6 @@
             aria-label="Buka segel surat berbentuk hati"
           >
             <svg viewBox="0 0 100 92" class="heart-svg">
-              <!-- Belahan Kiri -->
               <g class="heart-half heart-left">
                 <path
                   d="M50,86 C20,66 4,48 4,28 C4,12 16,4 30,4 C40,4 46,10 50,18 L50,86 Z"
@@ -140,7 +125,6 @@
                   opacity="0.75"
                 />
               </g>
-              <!-- Belahan Kanan -->
               <g class="heart-half heart-right">
                 <path
                   d="M50,86 C80,66 96,48 96,28 C96,12 84,4 70,4 C60,4 54,10 50,18 L50,86 Z"
@@ -168,17 +152,226 @@
     <p class="hint-text" id="hintText">Ketuk segel hati untuk membuka surat</p>
   </main>
 
-  <!-- Overlay penuh setelah transisi zoom selesai (Placeholder Scene 2) -->
+  <!-- ===== SCENE 2: OUR LITTLE MEMORIES OF 2026 ===== -->
   <section class="scene-two-overlay" id="sceneTwoOverlay" aria-hidden="true">
-    <div class="scene-two-card">
-      <p class="scene-two-eyebrow">Chapter 01 • 2026</p>
-      <h2 class="scene-two-title">Our Sweet Memories Begin</h2>
-      <p class="scene-two-copy">
-        Transisi Scene 1 selesai. Bagian ini sudah siap kamu sambungkan dengan isi Scene 2 website Happy New Year 2026 milikmu.
-      </p>
-      <button class="replay-btn" id="replayBtn" type="button">Ulangi Amplop</button>
+    <div class="scrapbook-scroll-area" id="scrapbookScrollArea">
+      <!-- Ornamen lembut Scene 2 -->
+      <div class="s2-ornaments" aria-hidden="true">
+        <span class="s2-doodle s2-d1">✦</span>
+        <span class="s2-doodle s2-d2">♡</span>
+        <span class="s2-doodle s2-d3">✿</span>
+        <span class="s2-doodle s2-d4">✧</span>
+        <span class="s2-doodle s2-d5">♡</span>
+        <span class="s2-doodle s2-d6">✦</span>
+      </div>
+
+      <!-- Header Scene 2 -->
+      <header class="s2-header">
+        <h2 class="s2-title">Our Little Memories</h2>
+        <p class="s2-subtitle">a collection of moments from 2026</p>
+      </header>
+
+      <!-- Timeline Polaroid dengan Tali Melengkung -->
+      <div class="polaroid-timeline" id="polaroidTimeline">
+        <svg class="string-svg" id="stringSvg" aria-hidden="true">
+          <path id="stringPath" fill="none" stroke="#6F4E37" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+
+        <!-- Polaroid 1 -->
+        <article
+          class="polaroid-item align-left tilt-left"
+          tabindex="0"
+          role="button"
+          aria-label="Buka kenangan Our First Little Moment"
+          data-title="Our First Little Moment"
+          data-note="Here's to the night everything started to feel extra fun. Looking back at this still brings back the best laughs and reminds me how happy I am with you."
+        >
+          <div class="polaroid-pin" aria-hidden="true"></div>
+          <div class="polaroid-photo">
+            <img
+              src="assets/image/1.jfif"
+              alt="Our First Little Moment"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h3 class="polaroid-title">Our First Little Moment</h3>
+          </div>
+        </article>
+
+        <!-- Polaroid 2 -->
+        <article
+          class="polaroid-item align-right tilt-right"
+          tabindex="0"
+          role="button"
+          aria-label="Buka kenangan A Day to Remember"
+          data-title="A Day to Remember"
+          data-note="Just one of those days that felt really light, simple, and good from start to finish. I'm really glad I got to share it and keep this little memory."
+        >
+          <div class="polaroid-pin" aria-hidden="true"></div>
+          <div class="polaroid-photo">
+            <img
+              src="assets/image/2.jfif"
+              alt="A Day to Remember"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h3 class="polaroid-title">A Day to Remember</h3>
+          </div>
+        </article>
+
+        <!-- Polaroid 3 -->
+        <article
+          class="polaroid-item align-left tilt-right-sm"
+          tabindex="0"
+          role="button"
+          aria-label="Buka kenangan The Randomest Day"
+          data-title="The Randomest Day"
+          data-note="Nothing was really planned that day, and somehow it became one of my favorites. The spontaneous ones always turn into the stories I smile at the most."
+        >
+          <div class="polaroid-pin" aria-hidden="true"></div>
+          <div class="polaroid-photo">
+            <img
+              src="assets/image/3.jfif"
+              alt="The Randomest Day"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h3 class="polaroid-title">The Randomest Day</h3>
+          </div>
+        </article>
+
+        <!-- Polaroid 4 -->
+        <article
+          class="polaroid-item align-right tilt-left-sm"
+          tabindex="0"
+          role="button"
+          aria-label="Buka kenangan One of My Favorites"
+          data-title="One of My Favorites"
+          data-note="I really love how calm and easy this little moment felt. It didn't take anything big to make it special, just good company and a quiet pause together."
+        >
+          <div class="polaroid-pin" aria-hidden="true"></div>
+          <div class="polaroid-photo">
+            <img
+              src="assets/image/4.jfif"
+              alt="One of My Favorites"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h3 class="polaroid-title">One of My Favorites</h3>
+          </div>
+        </article>
+
+        <!-- Polaroid 5 -->
+        <article
+          class="polaroid-item align-left tilt-left"
+          tabindex="0"
+          role="button"
+          aria-label="Buka kenangan Little Things I Love"
+          data-title="Little Things I Love"
+          data-note="Thank you for all the little moments, random jokes, and warm memories we shared in 2026. I'm so glad I get to look forward to many more ahead with you."
+        >
+          <div class="polaroid-pin" aria-hidden="true"></div>
+          <div class="polaroid-photo">
+            <img
+              src="assets/image/5.jfif"
+              alt="Little Things I Love"
+            />
+          </div>
+          <div class="polaroid-caption">
+            <h3 class="polaroid-title">Little Things I Love</h3>
+          </div>
+        </article>
+      </div>
+
+      <!-- Kartu Penutup Scene 2 (Hanya tombol Turn the Page) -->
+      <div class="s2-closing-card" id="s2ClosingCard">
+        <h3 class="closing-title">That's a wrap for 2026!</h3>
+        <button class="turn-page-btn" id="turnPageBtn" type="button">Turn the Page</button>
+      </div>
     </div>
+
+    <!-- Modal Zoom Polaroid -->
+    <div class="polaroid-modal" id="polaroidModal" aria-hidden="true">
+      <div class="polaroid-modal-backdrop" id="modalBackdrop"></div>
+      <div class="polaroid-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close-btn" id="modalCloseBtn" type="button" aria-label="Tutup foto">&times;</button>
+        <div class="modal-photo-wrap">
+          <img id="modalImg" src="" alt="Expanded memory" />
+        </div>
+        <div class="modal-caption">
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-date" id="modalDate"></p>
+          <p class="modal-note" id="modalNote"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Layer Confetti Transisi Scene 2 -> Scene 3 -->
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
   </section>
+
+  <!-- ===== SCENE 3: ONE LAST LETTER FOR YOU ===== -->
+  <section class="scene-three-overlay" id="sceneThreeOverlay" aria-hidden="true">
+    <!-- Ornamen dekoratif minimal -->
+    <div class="s3-ornaments" aria-hidden="true">
+      <span class="s3-doodle s3-d1">✦</span>
+      <span class="s3-doodle s3-d2">♡</span>
+      <span class="s3-doodle s3-d3">✿</span>
+      <span class="s3-doodle s3-d4">✧</span>
+      <span class="s3-doodle s3-d6">✦</span>
+      <span class="s3-doodle s3-d7">♡</span>
+    </div>
+
+    <div class="s3-scroll-area" id="s3ScrollArea">
+      <p class="s3-eyebrow">One last thing before 2027...</p>
+
+      <!-- Kertas Surat Terlipat -> Pop-up -> Terbuka -> Typewriter -->
+      <div class="s3-letter-stage" id="s3LetterStage">
+        <article class="s3-letter-card" id="s3LetterCard">
+          <!-- Lipatan penutup atas surat (awal tertutup dengan pita/hati) -->
+          <div class="s3-letter-fold" id="s3LetterFold" aria-hidden="true">
+            <div class="fold-sticker">
+              <span class="fold-heart">♥</span>
+            </div>
+          </div>
+
+          <!-- Isi surat vertikal Ivory Mist -->
+          <div class="s3-letter-content" id="s3LetterContent">
+            <div class="s3-letter-inner-border">
+              <h2 class="s3-salutation" id="s3Salutation"></h2>
+
+              <div class="s3-divider" id="s3Divider" aria-hidden="true">
+                <span></span><i class="tiny-heart">♥</i><span></span>
+              </div>
+
+              <div class="s3-paragraphs">
+                <p class="s3-para" id="s3Para1"></p>
+                <p class="s3-para" id="s3Para2"></p>
+                <p class="s3-para" id="s3Para3"></p>
+              </div>
+
+              <div class="s3-signature-wrap" id="s3SignatureWrap">
+                <p class="s3-sign-label">With warmth,</p>
+                <p class="s3-signature" id="s3Signature"></p>
+                <span class="s3-sign-deco" aria-hidden="true">― ♥ ―</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Tombol Read Again (kembali ke amplop awal) -->
+      <div class="s3-actions">
+        <button class="read-again-btn" id="readAgainBtn" type="button">Read Again</button>
+      </div>
+    </div>
+
+    <!-- Confetti Perayaan Penutup Scene 3 -->
+    <div class="s3-confetti-layer" id="s3ConfettiLayer" aria-hidden="true"></div>
+  </section>
+
+  <!-- Lagu Latar Scene 2 & 3 (sesuaikan ekstensi jika bukan .mp3, misal .m4a atau .wav) -->
+  <audio id="bgMusic" src="assets/lagu.mp3" loop preload="auto"></audio>
 
   <script src="script.js"></script>
 </body>
