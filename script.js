@@ -523,7 +523,7 @@ async function startFinalLetterTyping() {
   spawnConfetti(s3ConfettiLayer, ["#F7DAD9", "#FBF2C0", "#FFF8E7", "#6F4E37"], 56);
 }
 
-// ===== TOMBOL "READ AGAIN" -> ANIMASI LEBIH LAMBAT + SUARA KERTAS + FADE OUT LAGU =====
+// ===== TOMBOL "READ AGAIN" -> LANGSUNG KE SCENE 1 (AMPLOP) TANPA GLIMPSE POLAROID =====
 if (readAgainBtn) {
   readAgainBtn.addEventListener("click", () => {
     ensureAudio();
@@ -532,47 +532,41 @@ if (readAgainBtn) {
 
     typingRunId += 1;
 
+    // 1. Sembunyikan Scene 2 (Polaroid) & kembalikan surat ke amplop SEKETIKA
+    //    saat Scene 3 masih menutupi layar, agar tidak sempat terlihat sama sekali
+    sceneTwoOverlay.style.transition = "none";
+    sceneTwoOverlay.classList.remove("active", "turning-page");
+    sceneTwoOverlay.setAttribute("aria-hidden", "true");
+    if (scrapbookScrollArea) {
+      scrapbookScrollArea.classList.remove("scroll-locked");
+      scrapbookScrollArea.scrollTop = 0;
+    }
+    if (confettiLayer) confettiLayer.innerHTML = "";
+    polaroidModal.classList.remove("open");
+    polaroidModal.setAttribute("aria-hidden", "true");
+
+    const envelopeFront = envelopeContainer.querySelector(".envelope-front");
+    if (envelopeFront) {
+      envelopeContainer.insertBefore(letterPaper, envelopeFront);
+    }
+    letterPaper.classList.remove("zoom-active");
+    letterPaper.removeAttribute("style");
+    envelopeContainer.classList.remove("letter-out", "flap-open", "seal-broken");
+    document.body.classList.remove("is-transitioning");
+    envelopeFloat.classList.remove("paused");
+
+    // 2. Tutup Scene 3 secara perlahan (fade out langsung menampilkan amplop awal)
     sceneThreeOverlay.classList.remove("active");
     sceneThreeOverlay.setAttribute("aria-hidden", "true");
     s3ConfettiLayer.innerHTML = "";
 
+    // 3. Setelah Scene 3 selesai memudar, reset state Scene 3 & aktifkan kembali transisi Scene 2
     setTimeout(() => {
       sceneThreeOverlay.classList.remove("letter-popped", "letter-unfolded");
       resetFinalLetterText();
-
-      sceneTwoOverlay.classList.remove("active", "turning-page");
-      sceneTwoOverlay.setAttribute("aria-hidden", "true");
-      if (scrapbookScrollArea) {
-        scrapbookScrollArea.classList.remove("scroll-locked");
-        scrapbookScrollArea.scrollTop = 0;
-      }
-      if (confettiLayer) confettiLayer.innerHTML = "";
-      polaroidModal.classList.remove("open");
-      polaroidModal.setAttribute("aria-hidden", "true");
-
-      const envelopeFront = envelopeContainer.querySelector(".envelope-front");
-      if (envelopeFront) {
-        envelopeContainer.insertBefore(letterPaper, envelopeFront);
-      }
-
-      letterPaper.classList.remove("zoom-active");
-      letterPaper.removeAttribute("style");
-      envelopeContainer.classList.remove("letter-out");
-
-      setTimeout(() => {
-        envelopeContainer.classList.remove("flap-open");
-      }, 450);
-
-      setTimeout(() => {
-        envelopeContainer.classList.remove("seal-broken");
-        document.body.classList.remove("is-transitioning");
-      }, 1100);
-
-      setTimeout(() => {
-        envelopeFloat.classList.remove("paused");
-        isOpening = false;
-      }, 1650);
-    }, 950);
+      sceneTwoOverlay.style.transition = "";
+      isOpening = false;
+    }, 1450);
   });
 }
 
